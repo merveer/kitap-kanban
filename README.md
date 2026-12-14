@@ -2,7 +2,7 @@
 
 **TNCGroup — Web Geliştirme; Yapay Zeka Proje Yönergesi** kapsamında geliştirilmiş, modern arayüzlü ve `LocalStorage` destekli üç sütunlu Kanban kitap takip uygulamasıdır.
 
-> **Canlı Demo:** `<!-- Yayına aldıktan sonra Netlify / Vercel linkinizi buraya ekleyin -->`  
+> **Canlı Demo:** https://kitap-kanban.netlify.app  
 > **GitHub Deposu:** https://github.com/merveer/kitap-kanban
 
 ---
